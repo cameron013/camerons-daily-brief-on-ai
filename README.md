@@ -1,6 +1,6 @@
 # Cameron's Daily Brief on AI Infrastructure
 
-A daily read on the AI industry covering headlines, financing, and deals among frontier labs, hyperscalers, neoclouds, inference platforms, and chip makers. Modeled after Dick Cheney's brief to the President and his staff.
+A daily read on the AI industry covering headlines, financing, and deals among frontier labs, hyperscalers, neoclouds, inference platforms, and chip makers.
 
 **Read today's brief:** https://cameron013.github.io/camerons-daily-brief-on-ai/
 
